@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore climbing and woodland trails, open the kit checklist and practise checking an enquiry.">
+  <title>Outdoor Pursuits | Original with skill notes | Adventure Cymru</title>
+  <link rel="stylesheet" href="../../../assets/shared/css/bootstrap-5.3.8.css">
+  <link rel="stylesheet" href="../../../assets/shared/css/styles-2230df74f62c.css">
+  <script src="../../../assets/shared/js/enquiry-35dae25c053b.js" defer></script>
+<link rel="stylesheet" href="../css/skills.css"></head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-md site-header" data-bs-theme="dark" aria-label="Main navigation">
+      <div class="container-fluid site-container">
+        <a class="navbar-brand" href="../index.html"><img class="brand-mark" src="../../../assets/shared/images/adventure-cymru-logo.png" width="240" height="192" alt="">Adventure Cymru</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu"
+                aria-controls="site-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="site-menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Welcome</a></li>
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Outdoor Pursuits</a></li>
+            <li class="nav-item"><a class="nav-link" href="../wilderness-awareness/index.html">Wilderness Awareness</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container-fluid site-container page-main">
+    <div class="row">
+      <div class="col-12">
+        <h1 class="page-title">Outdoor Pursuits</h1>
+        <p class="intro">Rock climbing is a good place to start if you want to try a new challenge together. Your instructor will introduce the equipment and guide you through the first steps. If you prefer to stay closer to the ground, you can explore the woodland trails and practise following a route.</p>
+      </div>
+    </div>
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <figure class="position-relative mb-0">
+          <img class="media-frame" src="../../../assets/shared/images/outdoor-climbing.png" width="1672" height="941" alt="A helmeted beginner rock climbing with a rope">
+          <figcaption class="media-caption">Beginner rock climbing</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6">
+        <figure class="position-relative mb-0">
+          <video class="media-frame" controls preload="metadata" poster="../../../assets/shared/images/woodland-trail.png"
+                 aria-label="Trail preview" aria-describedby="video-description">
+            <source src="../../../assets/shared/media/trail-preview.mp4" type="video/mp4">
+            <a href="../../../assets/shared/media/trail-preview.mp4">Open the trail preview video</a>
+          </video>
+          <figcaption>
+            <span class="media-caption">Trail preview</span>
+            <p class="video-description" id="video-description">Silent preview of a woodland trail, a stone footbridge and an Eryri lake.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-md-5">
+        <article class="card content-card">
+          <div class="card-body">
+            <h2>Plan your visit</h2>
+            <p>Planning a visit for your family? Use the kit checklist to see what you need to bring. If you are missing some of the basics, ask us about borrowing equipment when you enquire. Our trail preview gives you an idea of what to expect before you arrive.</p>
+            <a class="document-link" href="../../../assets/shared/downloads/kit-checklist.pdf"><span class="file-type" aria-hidden="true">PDF</span>Kit checklist <span class="visually-hidden">(PDF)</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-7">
+        <section class="card content-card">
+          <div class="card-body">
+            <h2 id="enquiry-heading">Ask about a family visit</h2>
+            <p>To ask about Saturday availability, activities or kit, use the enquiry form on this page. Tick the reply box and include an email address if you would like us to get back to you.</p>
+            <form id="enquiry-form" class="enquiry-form" novalidate aria-labelledby="enquiry-heading">
+              <div class="mb-2">
+                <label class="form-label mb-1" for="enquiry-topic">Topic</label>
+                <select class="form-select" id="enquiry-topic" name="topic">
+                  <option value="" disabled selected>Choose a topic</option>
+                </select>
+              </div>
+              <div class="mb-2">
+                <label class="form-label mb-1" for="enquiry-message">Message</label>
+                <textarea class="form-control" id="enquiry-message" name="message" rows="2" placeholder="Ask about activities, Saturdays or kit"></textarea>
+              </div>
+              <div class="row gx-2 gy-2 align-items-end">
+                <div class="col-lg-auto pb-lg-2">
+                  <div class="form-check">
+                    <input class="form-check-input" id="enquiry-reply" name="reply" type="checkbox">
+                    <label class="form-check-label" for="enquiry-reply">I’d like a reply</label>
+                  </div>
+                </div>
+                <div class="col-lg">
+                  <label class="form-label mb-1" for="enquiry-email">Email address</label>
+                  <input class="form-control" id="enquiry-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+                </div>
+                <div class="col-lg-auto"><button class="btn btn-gold" type="submit">Check enquiry</button></div>
+              </div>
+              <p id="enquiry-result" class="enquiry-result" role="status"></p>
+              <p id="enquiry-preview" class="enquiry-preview" hidden><strong>Message preview</strong> <span id="enquiry-preview-text"></span></p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer py-3">
+    <div class="container-fluid site-container">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-auto"><a class="navbar-brand m-0" href="../index.html"><img class="brand-mark" src="../../../assets/shared/images/adventure-cymru-logo.png" width="240" height="192" alt="">Adventure Cymru</a></div>
+        <nav class="col-md-auto ms-md-auto" aria-label="Footer navigation">
+          <ul class="footer-links list-unstyled m-0">
+            <li><a href="../index.html">Welcome</a></li>
+            <li><a href="index.html">Outdoor Pursuits</a></li>
+            <li><a href="../wilderness-awareness/index.html">Wilderness Awareness</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../assets/shared/js/popper-2.11.8.min.js"></script>
+  <script src="../../../assets/shared/js/bootstrap-5.3.8.js"></script>
+
+<!-- Teaching annotations. The website above belongs to the original practice exemplar. -->
+<aside id="skills-toolbar" class="skills-toolbar" aria-label="Website skills guide" hidden>
+  <div class="skills-frame skills-toolbar-row">
+    <div><strong class="skills-title">Skills on Outdoor Pursuits</strong><p>Choose a numbered marker to see where the skill is used.</p></div>
+    <div class="skills-actions">
+      <a class="skills-button" href="../../../index.html?page=outdoor-pursuits#examples">Back to gallery</a>
+      <details id="skills-menu" class="skills-menu">
+        <summary>Skills on this page</summary>
+        <ul><li><button type="button" data-open="09" aria-controls="skills-drawer" aria-expanded="false"><span class="skills-number skills-medium" aria-hidden="true">09</span> <span>Embedded video</span></button></li><li><button type="button" data-open="12" aria-controls="skills-drawer" aria-expanded="false"><span class="skills-number skills-complex" aria-hidden="true">12</span> <span>Complex form validation</span></button></li><li><button type="button" data-open="13" aria-controls="skills-drawer" aria-expanded="false"><span class="skills-number skills-complex" aria-hidden="true">13</span> <span>String methods</span></button></li><li><button type="button" data-open="14" aria-controls="skills-drawer" aria-expanded="false"><span class="skills-number skills-complex" aria-hidden="true">14</span> <span>Use of arrays</span></button></li></ul>
+      </details>
+      <a class="skills-button" href="../skills/index.html">All 15 skills</a>
+      <button type="button" class="skills-button skills-switch" id="skills-toggle" aria-controls="skills-markers" aria-pressed="true">Hide markers</button>
+    </div>
+  </div>
+</aside>
+<div class="skills-markers" id="skills-markers" role="group" aria-label="Numbered skill markers" hidden>
+<button type="button" class="skills-marker" data-open="09" data-target="video.media-frame" data-anchor="" data-x="0.93" data-y="14"
+  aria-label="Skill 09. Embedded video" aria-controls="skills-drawer" aria-expanded="false" title="Embedded video"><span class="skills-number skills-medium" aria-hidden="true">09</span><span class="skills-marker-name" aria-hidden="true">Embedded video</span></button>
+<button type="button" class="skills-marker" data-open="12" data-target="#enquiry-form" data-anchor="#enquiry-heading" data-x="0.94" data-y="-11"
+  aria-label="Skill 12. Complex form validation" aria-controls="skills-drawer" aria-expanded="false" title="Complex form validation"><span class="skills-number skills-complex" aria-hidden="true">12</span><span class="skills-marker-name" aria-hidden="true">Form validation</span></button>
+<button type="button" class="skills-marker" data-open="13" data-target="#enquiry-message" data-anchor="" data-x="0.9" data-y="-34"
+  aria-label="Skill 13. String methods" aria-controls="skills-drawer" aria-expanded="false" title="String methods"><span class="skills-number skills-complex" aria-hidden="true">13</span><span class="skills-marker-name" aria-hidden="true">String methods</span></button>
+<button type="button" class="skills-marker" data-open="14" data-target="#enquiry-topic" data-anchor="" data-x="0.9" data-y="-34"
+  aria-label="Skill 14. Use of arrays" aria-controls="skills-drawer" aria-expanded="false" title="Use of arrays"><span class="skills-number skills-complex" aria-hidden="true">14</span><span class="skills-marker-name" aria-hidden="true">Use of arrays</span></button>
+</div>
+<aside id="skills-drawer" class="skills-drawer" aria-label="Skill details" hidden>
+  <div class="skills-drawer-controls"><button type="button" class="skills-button" id="skills-close">Close note</button></div>
+  <article data-note="09" class="skills-note" hidden>
+  <p class="skills-level"><span class="skills-number skills-medium" aria-hidden="true">09</span> <span>Medium skill</span></p>
+  <h2 tabindex="-1">Embedded video</h2>
+  <p class="skills-where"><strong>Where to look</strong> The Trail preview video next to the climbing photo on a wide screen.</p>
+  <p>The &lt;video&gt; tag plays a local MP4. controls shows the player buttons, and poster supplies the picture shown before playback. A fallback link points to the same file.</p>
+  <p class="skills-try"><strong>Try it</strong> Press Play, then Pause. In the DOM panel look for video and its source element.</p>
+  </article>
+<article data-note="12" class="skills-note" hidden>
+  <p class="skills-level"><span class="skills-number skills-complex" aria-hidden="true">12</span> <span>Complex skill</span></p>
+  <h2 tabindex="-1">Complex form validation</h2>
+  <p class="skills-where"><strong>Where to look</strong> The family visit form and the Check enquiry button.</p>
+  <p>The submit handler stops the form from sending. It checks the topic, a message with real text, an email when a reply is requested, and the email format. If a check fails, the script shows an error and moves focus to that field.</p>
+  <p class="skills-try"><strong>Try it</strong> Choose a topic, enter a message, tick I’d like a reply and leave email blank. Choose Check enquiry to see the error.</p>
+  </article>
+<article data-note="13" class="skills-note" hidden>
+  <p class="skills-level"><span class="skills-number skills-complex" aria-hidden="true">13</span> <span>Complex skill</span></p>
+  <h2 tabindex="-1">String methods</h2>
+  <p class="skills-where"><strong>Where to look</strong> The Message box and the Message preview below the form.</p>
+  <p>The script uses trim() to remove spaces at the ends of the message and slice(0, 80) to keep its first 80 characters. If the trimmed message is longer, the preview ends with an ellipsis.</p>
+  <p class="skills-try"><strong>Try it</strong> Enter more than 80 characters, with spaces at both ends. Choose a topic and use Check enquiry to see the shortened preview.</p>
+  </article>
+<article data-note="14" class="skills-note" hidden>
+  <p class="skills-level"><span class="skills-number skills-complex" aria-hidden="true">14</span> <span>Complex skill</span></p>
+  <h2 tabindex="-1">Use of arrays</h2>
+  <p class="skills-where"><strong>Where to look</strong> The Topic dropdown in the family visit form.</p>
+  <p>The topics array stores three choices in one list. A for…of loop takes each item and adds it to the dropdown. The HTML supplies only the Choose a topic placeholder.</p>
+  <p class="skills-try"><strong>Try it</strong> Open Topic in the browser, then find the same three items at the top of enquiry.js in Dreamweaver.</p>
+  </article>
+</aside>
+<noscript><p class="skills-frame">Open the <a href="../skills/index.html">key to all 15 skills</a>.</p></noscript>
+<script src="../js/skills.js" defer></script>
+</body>
+</html>

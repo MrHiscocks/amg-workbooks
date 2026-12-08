@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore climbing and woodland trails, open the kit checklist and practise checking an enquiry.">
+  <title>Outdoor Pursuits | Original exemplar | Adventure Cymru</title>
+  <link rel="stylesheet" href="../../../assets/shared/css/bootstrap-5.3.8.css">
+  <link rel="stylesheet" href="../../../assets/shared/css/styles-2230df74f62c.css">
+  <script src="../../../assets/shared/js/enquiry-35dae25c053b.js" defer></script>
+  <link rel="stylesheet" href="../../../assets/return.css">
+</head>
+<body>
+  <aside class="example-gallery-bar" aria-label="Design gallery">
+    <a href="../../../index.html?page=outdoor-pursuits#examples">Back to gallery</a>
+    <span>Original exemplar</span>
+  </aside>
+  <header>
+    <nav class="navbar navbar-expand-md site-header" data-bs-theme="dark" aria-label="Main navigation">
+      <div class="container-fluid site-container">
+        <a class="navbar-brand" href="../index.html"><img class="brand-mark" src="../../../assets/shared/images/adventure-cymru-logo.png" width="240" height="192" alt="">Adventure Cymru</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu"
+                aria-controls="site-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="site-menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Welcome</a></li>
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Outdoor Pursuits</a></li>
+            <li class="nav-item"><a class="nav-link" href="../wilderness-awareness/index.html">Wilderness Awareness</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container-fluid site-container page-main">
+    <div class="row">
+      <div class="col-12">
+        <h1 class="page-title">Outdoor Pursuits</h1>
+        <p class="intro">Rock climbing is a good place to start if you want to try a new challenge together. Your instructor will introduce the equipment and guide you through the first steps. If you prefer to stay closer to the ground, you can explore the woodland trails and practise following a route.</p>
+      </div>
+    </div>
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <figure class="position-relative mb-0">
+          <img class="media-frame" src="../../../assets/shared/images/outdoor-climbing.png" width="1672" height="941" alt="A helmeted beginner rock climbing with a rope">
+          <figcaption class="media-caption">Beginner rock climbing</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6">
+        <figure class="position-relative mb-0">
+          <video class="media-frame" controls preload="metadata" poster="../../../assets/shared/images/woodland-trail.png"
+                 aria-label="Trail preview" aria-describedby="video-description">
+            <source src="../../../assets/shared/media/trail-preview.mp4" type="video/mp4">
+            <a href="../../../assets/shared/media/trail-preview.mp4">Open the trail preview video</a>
+          </video>
+          <figcaption>
+            <span class="media-caption">Trail preview</span>
+            <p class="video-description" id="video-description">Silent preview of a woodland trail, a stone footbridge and an Eryri lake.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-md-5">
+        <article class="card content-card">
+          <div class="card-body">
+            <h2>Plan your visit</h2>
+            <p>Planning a visit for your family? Use the kit checklist to see what you need to bring. If you are missing some of the basics, ask us about borrowing equipment when you enquire. Our trail preview gives you an idea of what to expect before you arrive.</p>
+            <a class="document-link" href="../../../assets/shared/downloads/kit-checklist.pdf"><span class="file-type" aria-hidden="true">PDF</span>Kit checklist <span class="visually-hidden">(PDF)</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-7">
+        <section class="card content-card">
+          <div class="card-body">
+            <h2 id="enquiry-heading">Ask about a family visit</h2>
+            <p>To ask about Saturday availability, activities or kit, use the enquiry form on this page. Tick the reply box and include an email address if you would like us to get back to you.</p>
+            <form id="enquiry-form" class="enquiry-form" novalidate aria-labelledby="enquiry-heading">
+              <div class="mb-2">
+                <label class="form-label mb-1" for="enquiry-topic">Topic</label>
+                <select class="form-select" id="enquiry-topic" name="topic">
+                  <option value="" disabled selected>Choose a topic</option>
+                </select>
+              </div>
+              <div class="mb-2">
+                <label class="form-label mb-1" for="enquiry-message">Message</label>
+                <textarea class="form-control" id="enquiry-message" name="message" rows="2" placeholder="Ask about activities, Saturdays or kit"></textarea>
+              </div>
+              <div class="row gx-2 gy-2 align-items-end">
+                <div class="col-lg-auto pb-lg-2">
+                  <div class="form-check">
+                    <input class="form-check-input" id="enquiry-reply" name="reply" type="checkbox">
+                    <label class="form-check-label" for="enquiry-reply">I’d like a reply</label>
+                  </div>
+                </div>
+                <div class="col-lg">
+                  <label class="form-label mb-1" for="enquiry-email">Email address</label>
+                  <input class="form-control" id="enquiry-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+                </div>
+                <div class="col-lg-auto"><button class="btn btn-gold" type="submit">Check enquiry</button></div>
+              </div>
+              <p id="enquiry-result" class="enquiry-result" role="status"></p>
+              <p id="enquiry-preview" class="enquiry-preview" hidden><strong>Message preview</strong> <span id="enquiry-preview-text"></span></p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer py-3">
+    <div class="container-fluid site-container">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-auto"><a class="navbar-brand m-0" href="../index.html"><img class="brand-mark" src="../../../assets/shared/images/adventure-cymru-logo.png" width="240" height="192" alt="">Adventure Cymru</a></div>
+        <nav class="col-md-auto ms-md-auto" aria-label="Footer navigation">
+          <ul class="footer-links list-unstyled m-0">
+            <li><a href="../index.html">Welcome</a></li>
+            <li><a href="index.html">Outdoor Pursuits</a></li>
+            <li><a href="../wilderness-awareness/index.html">Wilderness Awareness</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../assets/shared/js/popper-2.11.8.min.js"></script>
+  <script src="../../../assets/shared/js/bootstrap-5.3.8.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+/* Change these values to try your own colour theme. */
+:root {
+  --page-bg: #e9f5fc;
+  --ink: #101f3c;
+  --menu-bg: #201e50;
+  --panel-bg: #d4ebfb;
+  --card-bg: #fff;
+  --line: #c9dfef;
+  --accent: #1747e0;
+  --accent-hover: #1437ac;
+  --radius: .65rem;
+}
+
+/* Bootstrap supplies the grid, cards, and form controls. These rules style them. */
+body {
+  background: var(--page-bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+h1, h2 { font-weight: 750; }
+h1 { font-size: clamp(2rem, 3.2vw, 3.3rem); letter-spacing: -.035em; }
+h2 { font-size: clamp(1.2rem, 2vw, 1.65rem); }
+.intro { max-width: 75ch; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:hover { color: var(--accent-hover); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.skip-link { background: var(--card-bg); padding: .5rem 1rem; }
+
+.site-header, .site-footer { background: var(--menu-bg); color: white; }
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: white;
+  font-weight: 750;
+}
+.navbar-brand:hover { color: white; }
+.navbar-brand img { width: 2.05rem; height: auto; }
+.site-header .nav-link, .site-footer .nav-link { color: white; }
+.site-header .nav-link { padding-inline: .7rem; }
+.site-header .nav-link.active { background: #ffffff26; }
+.site-header a:hover, .site-footer a:hover { text-decoration: underline; }
+.site-header :focus-visible, .site-footer :focus-visible { outline-color: white; }
+.site-footer .nav-link { padding-inline: .5rem; font-size: .875rem; }
+
+.btn-primary {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent-hover);
+  --bs-btn-hover-border-color: var(--accent-hover);
+  --bs-btn-active-bg: var(--accent-hover);
+  --bs-btn-active-border-color: var(--accent-hover);
+  font-weight: 650;
+}
+
+.card {
+  --bs-card-bg: var(--card-bg);
+  --bs-card-border-color: var(--line);
+  --bs-card-border-radius: var(--radius);
+  --bs-card-inner-border-radius: calc(var(--radius) - 1px);
+  color: var(--ink);
+}
+.card-header { background: var(--panel-bg); }
+.card-photo { width: 100%; height: auto; aspect-ratio: 2.35; object-fit: cover; }
+.media-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+img.media-photo { object-fit: cover; }
+video.media-photo { background: #182126; }
+.game-art { height: auto; }
+.list-group-item { border-color: var(--line); background: var(--card-bg); color: var(--ink); }
+.theme-panel { background: var(--panel-bg); color: var(--ink); }
+.document-link { font-weight: 700; }
+.file-type { border: 1px solid currentColor; border-radius: .25rem; padding: .1em .3em; margin-right: .35rem; font-size: .75em; }
+
+.enquiry-card .form-label { font-weight: 650; }
+.enquiry-result:not(:empty) { padding-top: .75rem; font-weight: 650; }
+#enquiry-preview { overflow-wrap: anywhere; }
+.form-check-input:checked { background-color: var(--accent); border-color: var(--accent); }
+
+.welcome-carousel { background: var(--menu-bg); }
+.welcome-carousel img { aspect-ratio: 3.25; object-fit: cover; height: auto; }
+.carousel-control-prev, .carousel-control-next {
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #14232ad9;
+  border-radius: .35rem;
+  opacity: 1;
+}
+.carousel-control-prev { left: .65rem; }
+.carousel-control-next { right: .65rem; }
+.carousel-control-prev-icon, .carousel-control-next-icon { width: 1.4rem; height: 1.4rem; }
+.welcome-carousel button:focus-visible { outline-color: white; }
+.carousel-indicators {
+  width: fit-content;
+  padding: 0 .4rem;
+  margin: 0 auto .55rem;
+  background: #14232ada;
+  border-radius: .35rem;
+}
+
+.forest-trail h1, .forest-trail h2, .forest-trail .navbar-brand { font-family: Georgia, serif; }
+.forest-trail .welcome-copy { background: var(--panel-bg); padding: clamp(1.25rem, 3vw, 2.75rem); }
+.forest-trail .welcome-copy h1 { font-size: clamp(2rem, 3vw, 2.8rem); }
+.mountain-air .intro { background: var(--panel-bg); padding: .9rem 1rem; border-radius: var(--radius); }
+.mountain-air .welcome-copy .intro { margin-inline: auto; }
+.heather-glow .welcome-carousel img { object-position: center 32%; }
+
+@media (min-width: 992px) {
+  .forest-trail .welcome-carousel { height: 100%; min-height: 20rem; }
+  .forest-trail .welcome-carousel .carousel-inner { position: absolute; inset: 0; }
+  .forest-trail .welcome-carousel .carousel-item,
+  .forest-trail .welcome-carousel img { height: 100%; }
+}
+@media (max-width: 991.98px) {
+  .site-header .navbar-collapse { padding-top: .6rem; }
+}
+@media (max-width: 575.98px) {
+  .welcome-carousel img { aspect-ratio: 16 / 10; }
+  .card-photo { aspect-ratio: 16 / 9; }
+}
